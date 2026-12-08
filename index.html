@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التجارة الإلكترونية | التكليف النهائي</title>
+  <style>
+    :root {
+      --primary: #155e75;
+      --primary-dark: #0e3f50;
+      --accent: #f59e0b;
+      --bg: #f3f7fa;
+      --text: #243746;
+      --muted: #5e7180;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.9;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: var(--white);
+      text-align: center;
+      padding: 42px 18px 35px;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 5vw, 42px);
+    }
+
+    header p {
+      margin: 0;
+      color: #e0f2fe;
+      font-size: 17px;
+    }
+
+    .student-info {
+      width: min(920px, 92%);
+      margin: -18px auto 28px;
+      padding: 16px 22px;
+      background: var(--white);
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(15, 45, 60, .09);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 8px 22px;
+      position: relative;
+    }
+
+    .student-info span { font-weight: bold; }
+    .student-info strong { color: var(--primary); }
+
+    main {
+      width: min(920px, 92%);
+      margin: 0 auto 40px;
+    }
+
+    section {
+      background: var(--white);
+      margin: 20px 0;
+      padding: 24px 28px;
+      border-radius: 16px;
+      box-shadow: 0 5px 18px rgba(15, 45, 60, .06);
+      border-right: 5px solid var(--primary);
+    }
+
+    h2 {
+      color: var(--primary-dark);
+      margin: 0 0 12px;
+      font-size: 23px;
+    }
+
+    p { margin: 8px 0; }
+    ul { padding-right: 24px; margin-bottom: 0; }
+    li { padding: 3px 0; }
+
+    .highlight {
+      background: #fff7e6;
+      border-right-color: var(--accent);
+    }
+
+    .welcome-area {
+      text-align: center;
+      border: 0;
+      background: #e6f4f8;
+    }
+
+    button {
+      border: 0;
+      border-radius: 9px;
+      padding: 12px 24px;
+      margin-top: 12px;
+      background: var(--primary);
+      color: white;
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background .2s, transform .2s;
+    }
+
+    button:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    #welcomeMessage {
+      min-height: 32px;
+      margin-top: 12px;
+      color: var(--primary-dark);
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 18px;
+      background: var(--primary-dark);
+      color: #e0f2fe;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 32px 15px; }
+      .student-info { flex-direction: column; align-items: center; text-align: center; }
+      section { padding: 20px 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>التجارة الإلكترونية</h1>
+    <p>مفهومها، أنواعها، أهميتها، ومستقبلها في العالم الرقمي</p>
+  </header>
+
+  <div class="student-info">
+    <span>اسم الطالب: <strong>فارس علاء محمد رضا</strong></span>
+    <span>السكشن: <strong>105</strong></span>
+    <span>الكود الجامعي: <strong>2500046</strong></span>
+  </div>
+
+  <main>
+    <section>
+      <h2>مقدمة عن التجارة الإلكترونية</h2>
+      <p>
+        التجارة الإلكترونية هي عملية بيع وشراء المنتجات والخدمات من خلال الإنترنت،
+        باستخدام المواقع الإلكترونية أو تطبيقات الهواتف الذكية. وقد أصبحت من أهم
+        وسائل التجارة الحديثة لأنها تتيح للأفراد والشركات الوصول إلى العملاء بسهولة
+        وفي أي وقت ومن أماكن مختلفة.
+      </p>
+    </section>
+
+    <section>
+      <h2>أنواع التجارة الإلكترونية</h2>
+      <ul>
+        <li><strong>من شركة إلى مستهلك (B2C):</strong> مثل شراء الملابس أو الأجهزة من متجر إلكتروني.</li>
+        <li><strong>من شركة إلى شركة (B2B):</strong> مثل تعامل الشركات مع الموردين عبر الإنترنت.</li>
+        <li><strong>من مستهلك إلى مستهلك (C2C):</strong> مثل بيع شخص منتجاً مستعملاً لشخص آخر عبر منصة إلكترونية.</li>
+        <li><strong>من مستهلك إلى شركة (C2B):</strong> مثل تقديم مستقل لخدمة تصميم إلى شركة.</li>
+      </ul>
+    </section>
+
+    <section class="highlight">
+      <h2>مميزات التجارة الإلكترونية</h2>
+      <ul>
+        <li>إمكانية التسوق على مدار 24 ساعة.</li>
+        <li>توفير الوقت والجهد وتسهيل مقارنة الأسعار.</li>
+        <li>الوصول إلى عدد كبير من العملاء في مناطق مختلفة.</li>
+        <li>تقليل بعض تكاليف تشغيل المتاجر التقليدية.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>التحديات والعيوب</h2>
+      <p>
+        رغم مميزاتها، تواجه التجارة الإلكترونية بعض التحديات، مثل مخاطر الاحتيال
+        الإلكتروني وسرقة البيانات، وعدم قدرة العميل على معاينة المنتج قبل شرائه،
+        بالإضافة إلى احتمالية تأخر الشحن أو اختلاف المنتج عن الصور المعروضة.
+        لذلك يجب استخدام مواقع موثوقة ووسائل دفع آمنة.
+      </p>
+    </section>
+
+    <section>
+      <h2>مستقبل التجارة الإلكترونية</h2>
+      <p>
+        من المتوقع أن تستمر التجارة الإلكترونية في النمو مع تطور الهواتف الذكية
+        والذكاء الاصطناعي ووسائل الدفع الرقمية. كما ستساعد التقنيات الحديثة على
+        تحسين تجربة المستخدم وتقديم اقتراحات تناسب احتياجات كل عميل.
+      </p>
+    </section>
+
+    <section class="welcome-area">
+      <h2>تفاعل مع الصفحة</h2>
+      <p>اضغط على الزر لعرض رسالة ترحيب.</p>
+      <button type="button" onclick="showWelcomeMessage()">اضغط هنا</button>
+      <p id="welcomeMessage" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>إعداد الطالب: فارس علاء محمد رضا | سكشن 105</p>
+  </footer>
+
+  <script>
+    function showWelcomeMessage() {
+      const message = document.getElementById("welcomeMessage");
+      message.textContent = "أهلاً بيك في صفحة التجارة الإلكترونية! نتمنى لك قراءة ممتعة.";
+    }
+  </script>
+
+</body>
+</html>
